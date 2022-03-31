@@ -27,15 +27,15 @@ node-red
 
 #### Add UI Widget Thermometer Node
 
-![usage-add-node](https://user-images.githubusercontent.com/43282496/161103933-751d9e48-ce4c-49b1-b8c5-1f782d6157a5.png)
+![usage-add-node](https://user-images.githubusercontent.com/43282496/161119076-7ac9be29-ac26-48b4-b944-f9169d3bd1c3.png)
 
 #### Node Settings
 
-![widget-settings](https://user-images.githubusercontent.com/43282496/159112367-83c602d5-632b-47f0-a1ab-3ce5591e8b89.png)
+![humidity-tree-widget-settings](https://user-images.githubusercontent.com/43282496/159228748-7e3b6e1c-35af-4cb5-91b2-7e103588cb70.png)
 
 #### Widget Display
 
-![widget-display](https://user-images.githubusercontent.com/43282496/159112338-5bddcab9-baf8-430f-90e5-9b3fe030bb83.png)
+![humidity-tree-widget](https://user-images.githubusercontent.com/43282496/159228823-743d5618-9f22-4c62-85b1-4b761916c811.png)
 
 #### Description
 
