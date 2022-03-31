@@ -39,25 +39,20 @@ node-red
 
 #### Description
 
-* No. `1` : Title - Thermometer's title
-* No. `2` : Top Area Color - Thermometer's mercury color at top area
-* No. `3` : Middle Area Color - Thermometer's mercury color at middle area
-* No. `4` : Bottom Area Color - Thermometer's mercury color at bottom area
-* No. `5` : Min. Temperature - Mininum temperature of thermometer for display
-* No. `6` : Max. Temperature - Maxinum temperature of thermometer for display
-* No. `7` : Unit - Unit for display, includes °C and °F
-* No. `8` : Scale - Thermometer size for display, includes 'normal' and 'small'
+* No. `1` : Title - Humidity-Tree widget title
+* No. `2` : Humidity Color at 100% - The color displayed when the humidity value is 100%
+* No. `3` : Humidity Color at 0% - The color displayed when the humidity value is 0%
 
 ### API Input
 Using `msg` object.
 
 | Property     | Mandatory   | Type      | Description |
 | ------------ |:-----------:|:---------:| ----------- |
-| payload      | Yes         | `Integer` | Temperature value for display on thermometer |
+| payload      | Yes         | `Integer` | Humidity value for display on virtual tree widget |
 
 *Remark*
 
-*If payload has value more than Max. Temperature settings, result thermometer mercury height at 100%.And if payload has value less than Mix. Temperature settings, result thermometer mercury height at 0%.*
+*The color displayed depends on the percentage of humidity between 0% and 100%. Therefore, if the current value is close to the previous value, the color will not seem to change much. Moreover, the duration of the color change is 1.5 seconds.*
 
 ### Usage Examples
 
