@@ -21,7 +21,7 @@ node-red
 
 ### Dashboard Example
 
-![example-thermometer](https://user-images.githubusercontent.com/43282496/161102321-09b2e6f7-9550-4e2e-b0ed-f0b92f146525.png)
+![example-humid-tree](https://user-images.githubusercontent.com/43282496/161120629-e41cff6f-b1b0-4094-a2df-85658a40a237.png)
 
 ### Usage
 
