@@ -1,6 +1,8 @@
+![humid-title](https://user-images.githubusercontent.com/43282496/161121171-f6dd58ee-1cf3-44f4-aa72-144761b4f593.png)
+
 <a href="https://nodered.org/" target="_blank">Node-RED</a> UI Widget Humidity node (Virtual Tree) for <a href="https://flows.nodered.org/node/node-red-dashboard" target="_blank">Node-RED Dashboard</a>. Easy to use for display humidity data (Virtual Tree) on Node-RED Dashboard.
 
-
+![palette-node](https://user-images.githubusercontent.com/43282496/161121431-86a44b67-ba69-4e71-8c80-6d193250e30e.png)
 
 ### Getting Started
 1. First, install <a href="https://nodered.org/docs/getting-started/local" target="_blank">Node-RED</a> by follow Node-RED installation guideline.
