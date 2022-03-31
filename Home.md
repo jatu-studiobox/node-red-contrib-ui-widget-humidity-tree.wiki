@@ -42,8 +42,8 @@ node-red
 #### Description
 
 * No. `1` : Title - Humidity-Tree widget title
-* No. `2` : Humidity Color at 100% - The color displayed when the humidity value is 100%
-* No. `3` : Humidity Color at 0% - The color displayed when the humidity value is 0%
+* No. `2` : Humidity Color at 100% - The color displayed when the humidity value is nearly 100%
+* No. `3` : Humidity Color at 0% - The color displayed when the humidity value is nearly 0%
 
 ### API Input
 Using `msg` object.
