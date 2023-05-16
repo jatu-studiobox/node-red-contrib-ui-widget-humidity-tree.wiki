@@ -1,3 +1,6 @@
+**Version 0.6.1**
+* Fix some errors.
+
 **Version 0.6.0**
 * Update switching tab recognize last value, while waiting new payload humidity.
 * Update hide error section at init state.
