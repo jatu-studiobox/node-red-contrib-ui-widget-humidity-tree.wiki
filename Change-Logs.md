@@ -1,3 +1,6 @@
+**Version 0.6.2**
+* Update readme file.
+
 **Version 0.6.1**
 * Fix some errors.
 
